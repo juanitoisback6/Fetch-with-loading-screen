@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+
+
+body {
+  font-family: sans-serif;
+  background: rgb(0, 0, 0) 0%;
+  font-family: 'Pixelify Sans', sans-serif;
+  color: #f8f8f8;
+}
+
+#tituloboton {
+ animation: brilloAnimado 3s ease-out infinite alternate;
+
+
+}
+
+#loader {
+
+text-align: center;
+
+}
+
+.loader {
+  font-size: 1.5rem;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+
+.post {
+  background: white;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#contenedor {
+/*Cuando agregamos un display flex, por defecto se   de izquierda a derecha*/
+          display: flex;
+          flex-wrap: wrap;
+          max-width: 900px;
+          margin: 0 auto;
+          justify-content: center;
+}
+
+#titulo{
+          animation: brilloAnimado 3s ease-out infinite alternate;
+          text-align: center;
+}
+
+#titulo::first-letter {
+  text-transform: uppercase;
+}
+
+#cuerpo {
+
+ 
+ background: radial-gradient(
+    circle,
+    rgba(0, 0, 0, 0.418) 0%,    
+    rgba(0, 0, 0, 0.452) 50%,  
+    rgba(190, 187, 11, 0.1) 100%    
+  );
+  border-radius: 10px;
+padding: 40px;
+  
+     
+
+}
+
+#cuerpo::first-letter {
+  text-transform: uppercase;
+}
+
+#boton {
+ display: flex;
+  gap: 20px;
+  flex-direction: column;
+  align-content: stretch;
+  align-items: center;
+  justify-content: start;
+}
+
+#button{
+
+  gap: 20px;
+  border-radius: 8px;
+color: #f8f8f8;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  font-family: 'Pixelify Sans', sans-serif;
+   
+}
+
+ 
+button:hover {
+   
+  transform: scale(1.1);
+}
+
+
+ 
+
+@keyframes brilloAnimado {
+      0% {
+        text-shadow: 0 0 1px #fff,
+                     0 0 10px rgba(241, 238, 34, 0.256),
+                     0 0 10px rgba(60, 78, 9, 0.76),
+                     0 0 10px rgb(11, 37, 37);
+      }
+    50% {
+        text-shadow: 0 0 1px #fff,
+                     0 6px 10px rgba(201, 198, 16, 0.326),
+                     0 10px 20px rgba(233, 248, 23, 0.432),
+                     0 0 30px rgba(165, 182, 15, 0.473);
+      }
+      100% {
+        text-shadow: 0 5px 10px #fff,
+                     0 0 10px rgba(146, 151, 76, 0.616),
+                     0 0 10px rgb(112, 114, 16),
+                     0 0 10px rgba(181, 184, 25, 0.568);
+      }
+
+
+    }
+
+
+     @keyframes typing {
+    from {
+      width: 0;
+       
+    }
+    to {
+      width: 60vw;
+       
+    }
+  }
+
+  @keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
